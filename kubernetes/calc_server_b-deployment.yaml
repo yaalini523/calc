@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: calc-server-b-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: calc-server-b
+  template:
+    metadata:
+      labels:
+        app: calc-server-b
+    spec:
+      containers:
+      - name: calc-server-b
+        image: calcacr123.azurecr.io/calc_server_b:latest
+        ports:
+        - containerPort: 5000

@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+.terraform.lock.hcl
+
+# Node / frontend (if needed)
+node_modules/
+build/
+dist/
+
+# Docker
+*.log
